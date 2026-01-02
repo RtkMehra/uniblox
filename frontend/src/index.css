@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-black font-sans antialiased text-base font-medium;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply tracking-normal font-bold text-black;
+  }
+}
+
+@layer utilities {
+  .btn-luxury {
+    @apply px-6 py-3 bg-black text-white text-sm font-bold tracking-wide uppercase hover:bg-luxury-gold transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-luxury-outline {
+    @apply px-6 py-3 border-2 border-black text-black text-sm font-bold tracking-wide uppercase hover:bg-black hover:text-white transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .input-luxury {
+    @apply w-full px-0 py-3 border-0 border-b border-gray-200 bg-transparent focus:outline-none focus:border-luxury-black transition-colors text-sm font-light placeholder-gray-400;
+  }
+
+  .card-luxury {
+    @apply bg-white p-8 border border-gray-100 hover:border-gray-300 transition-colors duration-300;
+  }
+}
